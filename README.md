@@ -7,7 +7,7 @@ Explicit referential actions for Ash relationships.
 Add the dependency to your `mix.exs`:
 
 ```elixir
-{:ash_referential_actions, "~> 0.1.1"}
+{:ash_referential_actions, "~> 0.1.2"}
 ```
 
 ## Why
