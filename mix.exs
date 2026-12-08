@@ -4,7 +4,7 @@ defmodule AshReferentialActions.MixProject do
   def project do
     [
       app: :ash_referential_actions,
-      version: "0.1.1",
+      version: "0.1.2",
       elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
       consolidate_protocols: Mix.env() not in [:dev, :test],

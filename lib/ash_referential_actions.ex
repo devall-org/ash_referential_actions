@@ -41,7 +41,6 @@ defmodule AshReferentialActions do
                          | name: name,
                            describe: "Declares a #{action} belongs_to relationship.",
                            examples: ["#{name} :parent, Parent"],
-                           no_depend_modules: [:destination],
                            schema:
                              Keyword.update!(
                                base.schema,
@@ -62,7 +61,6 @@ defmodule AshReferentialActions do
                           | name: name,
                             describe: "Declares a #{action} has_many relationship.",
                             examples: ["#{name} :children, Child"],
-                            no_depend_modules: [:destination],
                             transform: {__MODULE__, :transform_relationship, [action]}
                         }
                       end)
@@ -77,7 +75,6 @@ defmodule AshReferentialActions do
                          | name: name,
                            describe: "Declares a #{action} has_one relationship.",
                            examples: ["#{name} :child, Child"],
-                           no_depend_modules: [:destination],
                            transform: {__MODULE__, :transform_relationship, [action]}
                        }
                      end)
